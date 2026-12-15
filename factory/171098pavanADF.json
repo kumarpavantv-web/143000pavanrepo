@@ -1,0 +1,16 @@
+{
+	"name": "171098pavanADF",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "576ae34e-035d-40d8-b584-7b5f48c030bb",
+		"tenantId": "7b86c2b7-2733-4f9c-a9c7-9965fa0a493a"
+	}
+}
